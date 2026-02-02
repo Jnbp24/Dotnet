@@ -1,0 +1,14 @@
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\bin\Debug\net10.0\Lektion3_opg_3.1_mySolution.exe
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\bin\Debug\net10.0\Lektion3_opg_3.1_mySolution.deps.json
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\bin\Debug\net10.0\Lektion3_opg_3.1_mySolution.runtimeconfig.json
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\bin\Debug\net10.0\Lektion3_opg_3.1_mySolution.dll
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\bin\Debug\net10.0\Lektion3_opg_3.1_mySolution.pdb
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.AssemblyInfoInputs.cache
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.AssemblyInfo.cs
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.csproj.CoreCompileInputs.cache
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.dll
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\refint\Lektion3_opg_3.1_mySolution.dll
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.pdb
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\Lektion3_opg_3.1_mySolution.genruntimeconfig.cache
+C:\Users\jonas\Dotnet\repos\Dotnet\Lektion3_opg_3.1_mySolution\obj\Debug\net10.0\ref\Lektion3_opg_3.1_mySolution.dll
